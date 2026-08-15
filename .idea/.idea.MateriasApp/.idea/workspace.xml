@@ -9,7 +9,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="25843221-c369-4c12-b67a-5e6fc0a349ab" name="Changes" comment="" />
+    <list default="true" id="25843221-c369-4c12-b67a-5e6fc0a349ab" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.MateriasApp/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MateriasApp/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UI/Components/Pages/AgregarProfesor.razor" beforeDir="false" afterPath="$PROJECT_DIR$/UI/Components/Pages/AgregarProfesor.razor" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UI/Components/Pages/Profesores.razor" beforeDir="false" afterPath="$PROJECT_DIR$/UI/Components/Pages/Profesores.razor" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -74,7 +78,7 @@
     ]
   }
 }</component>
-  <component name="RunManager" selected=".NET Launch Settings Profile.UI: https">
+  <component name="RunManager" selected=".NET Launch Settings Profile.UI: http">
     <configuration name="UI: IIS Express" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/UI/UI.csproj" />
       <option name="LAUNCH_PROFILE_TFM" value="net8.0" />
@@ -135,6 +139,23 @@
       <workItem from="1772801798763" duration="6231000" />
       <workItem from="1772895209752" duration="3141000" />
       <workItem from="1772976639031" duration="13264000" />
+      <workItem from="1773344052594" duration="927000" />
+      <workItem from="1773403461605" duration="1407000" />
+      <workItem from="1773880327979" duration="312000" />
+      <workItem from="1773880801673" duration="426000" />
+      <workItem from="1774125588472" duration="1831000" />
+      <workItem from="1774549675237" duration="348000" />
+      <workItem from="1774550191656" duration="681000" />
+      <workItem from="1774552465909" duration="1414000" />
+      <workItem from="1774611029280" duration="4696000" />
+      <workItem from="1774808636153" duration="4379000" />
+      <workItem from="1774880511816" duration="2540000" />
+      <workItem from="1776376731853" duration="241000" />
+      <workItem from="1776376991517" duration="423000" />
+      <workItem from="1777080423673" duration="2273000" />
+      <workItem from="1779393776264" duration="711000" />
+      <workItem from="1779394756058" duration="461000" />
+      <workItem from="1780016942276" duration="843000" />
     </task>
     <servers />
   </component>

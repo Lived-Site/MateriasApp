@@ -93,6 +93,7 @@
         Repo.AgregarProfesor(profesor);
 
         Nav.NavigateTo($"/profesores/{nombreMateria}");
+        StateHasChanged();
     }
 
     public class FormProfesor

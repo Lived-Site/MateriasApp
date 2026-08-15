@@ -41,6 +41,10 @@
                     <p class="opinion">
                         "@profesor.Opinion"
                     </p>
+                    
+                    <div class=" Eliminar-Profe>">
+                        <button>Eliminar</button>
+                    </div>
 
                 </div>
             }
@@ -60,6 +64,11 @@
     protected override void OnParametersSet()
     {
         profesores = Repo.ObtenerPorMateria(nombreMateria);
+    }
+    
+    void EliminarProfesor()
+    {
+        
     }
 
 }
