@@ -195,12 +195,11 @@ namespace Repository
             da2.Previas.Add(new Previa(FIS, TipoCreditoPrevia.Parcial));
             pr.Previas.Add(new Previa(da1, TipoCreditoPrevia.Parcial));
             pr.Previas.Add(new Previa(SO, TipoCreditoPrevia.Parcial));
-            taller2.Previas.Add(new Previa(A2, TipoCreditoPrevia.Total));
+            taller2.Previas.Add(new Previa(A2, TipoCreditoPrevia.Parcial));
             taller2.Previas.Add(new Previa(taller1, TipoCreditoPrevia.Total));
             taller2.Previas.Add(new Previa(bd1, TipoCreditoPrevia.Total));
-            taller2.Previas.Add(new Previa(fisica, TipoCreditoPrevia.Parcial));
-            taller2.Previas.Add(new Previa(redes, TipoCreditoPrevia.Total));
-            taller2.Previas.Add(new Previa(da1, TipoCreditoPrevia.Total));
+            taller2.Previas.Add(new Previa(redes, TipoCreditoPrevia.Parcial));
+            taller2.Previas.Add(new Previa(da1, TipoCreditoPrevia.Parcial));
             mach.Previas.Add(new Previa(A1, TipoCreditoPrevia.Total));
             mach.Previas.Add(new Previa(pye, TipoCreditoPrevia.Total));
             ISA1.Previas.Add(new Previa(admin, TipoCreditoPrevia.Parcial));
