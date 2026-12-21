@@ -2,7 +2,7 @@
 @using Domain.Entities
 @using Domain.Enums
 @using Repository
-@using Services
+@using Service
 @inject MateriaRepository repo
 @inject MateriaService materiaService
 @rendermode InteractiveServer
@@ -37,7 +37,7 @@ else
             @foreach (var semestre in semestres)
             {
             <div class="semestre-col">
-                <h3 class="semestre-titulo">Semestre @semestre.Numero</h3>
+                <h3 class="semestre-titulo">@semestre.Titulo</h3>
 
                 @foreach (var materia in semestre.Materias)
                 {
@@ -120,7 +120,7 @@ else
 
             <div class="estado-selector">
                 <label>Estado de @materiaSeleccionada.Nombre:</label>
-                <select @key="materiaSeleccionada.Nombre"
+                <select @key="@($"{materiaSeleccionada.Nombre}-{selectVersion}")"
                         class="form-control"
                         @onchange="OnEstadoChanged">
                     
@@ -157,6 +157,9 @@ else
     private List<Semestre> semestres;
     private Materia materiaSeleccionada;
     private Usuario usuarioActual;
+    // Se incrementa cuando se rechaza un cambio de estado, para que el <select>
+    // se vuelva a dibujar con el estado real y no quede mostrando el rechazado.
+    private int selectVersion;
 
     protected override void OnInitialized()
     {
@@ -188,6 +191,7 @@ else
             if (nuevoEstado != EstadoMateria.NoCursada &&
                 !materiaService.PuedeCursar(materiaSeleccionada, usuarioActual))
             {
+                selectVersion++;
                 return;
             }
 

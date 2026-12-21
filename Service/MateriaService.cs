@@ -1,7 +1,7 @@
 using Domain.Entities;
 using Domain.Enums;
 
-namespace Services
+namespace Service
 {
     public class MateriaService
     {
@@ -18,8 +18,7 @@ namespace Services
                     estado != EstadoMateria.AprobadaTotal)
                     return false;
 
-                if (previa.TipoCredito == TipoCreditoPrevia.Parcial &&
-                    estado == EstadoMateria.NoCursada)
+                if (previa.TipoCredito == TipoCreditoPrevia.Parcial && estado != EstadoMateria.AprobadaParcial && estado != EstadoMateria.AprobadaTotal)
                     return false;
             }
 

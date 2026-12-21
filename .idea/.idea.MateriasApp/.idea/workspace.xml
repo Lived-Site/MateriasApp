@@ -17,7 +17,13 @@
   <component name="ChangeListManager">
     <list default="true" id="25843221-c369-4c12-b67a-5e6fc0a349ab" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.MateriasApp/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MateriasApp/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Domain/Entities/Semestre.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Domain/Entities/Semestre.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Repository/MateriaRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Repository/MateriaRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Service/MateriaService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Service/MateriaService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UI/Components/MateriaCard.razor" beforeDir="false" afterPath="$PROJECT_DIR$/UI/Components/MateriaCard.razor" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UI/Components/Pages/Materias.razor" beforeDir="false" afterPath="$PROJECT_DIR$/UI/Components/Pages/Materias.razor" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UI/Components/Pages/Profesores.razor" beforeDir="false" afterPath="$PROJECT_DIR$/UI/Components/Pages/Profesores.razor" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UI/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/UI/Program.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -251,7 +257,7 @@
       <workItem from="1784984418845" duration="714000" />
       <workItem from="1785183177009" duration="94000" />
       <workItem from="1790436079142" duration="584000" />
-      <workItem from="1797877253254" duration="447000" />
+      <workItem from="1797877253254" duration="2097000" />
     </task>
     <servers />
   </component>

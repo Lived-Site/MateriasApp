@@ -19,7 +19,7 @@ builder.Services.AddServerSideBlazor();
 
 // Servicios propios
 builder.Services.AddScoped<Repository.MateriaRepository>();
-builder.Services.AddScoped<Services.MateriaService>();
+builder.Services.AddScoped<Service.MateriaService>();
 
 builder.Services.AddSingleton<ProfesorRepository>();
 
@@ -84,15 +84,5 @@ app.Lifetime.ApplicationStarted.Register(() =>
 });
 
 
-app.MapPost("/app-closed", () =>
-{
-    Task.Run(async () =>
-    {
-        await Task.Delay(1000);
-
-        Environment.Exit(0);
-    });
-
-    return Results.Ok();
-});
+// El cierre de la app lo maneja ClientCircuitHandler (cuando se cierra el último circuito).
 app.Run();

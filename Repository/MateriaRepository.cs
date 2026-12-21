@@ -27,7 +27,9 @@ namespace Repository
 
             if (estadosGuardados.Count > 0)
             {
-                var dicEstados = estadosGuardados.ToDictionary(e => e.NombreMateria, e => e.Estado);
+                var dicEstados = estadosGuardados
+                    .GroupBy(e => e.NombreMateria)
+                    .ToDictionary(g => g.Key, g => g.Last().Estado);
 
                 foreach (var semestre in planBase)
                 {
@@ -183,6 +185,11 @@ namespace Repository
             semestre5.AgregarMateria(bd2);
             semestre5.AgregarMateria(da1);
             
+            //Semestre 5.5 (taller de receso)
+            var semestre5y5 = new Semestre(5.5m);
+            var tallerCom = new Materia("Taller de Comunicación y Liderazgo", "Taller de receso entre los semestres 5 y 6", 12, 2);
+            semestre5y5.AgregarMateria(tallerCom);
+
             //Semestre 6
             var semestre6  = new Semestre(6);
             var da2 = new Materia("Diseño de Aplicaciones 2", "",  12, 9);
@@ -218,7 +225,7 @@ namespace Repository
             
             var IA = new Materia("Inteligencia Artificial", "",16, 7);
             var ISA2 = new Materia("Ingeniería de software ágil 2", "", 16, 5);
-            var arqui2 = new Materia("Arquitecura de Software", "",16, 6);
+            var arqui2 = new Materia("Arquitectura de Software", "",16, 6);
             var seguridad = new Materia("Seguridad", "", 16, 3);
             var bigdata = new Materia("Big Data", "",  16, 4);
 
@@ -244,6 +251,11 @@ namespace Repository
             semestre7.AgregarMateria(ISA2);
             
             
+            //Semestre 7.5 (taller de receso)
+            var semestre7y5 = new Semestre(7.5m);
+            var tallerInnov = new Materia("Taller de Innovación y Emprendedurismo", "Taller de receso entre los semestres 7 y 8", 16, 3);
+            semestre7y5.AgregarMateria(tallerInnov);
+
             //Semestre 8
             var semestre8  = new Semestre(8);
             
@@ -288,6 +300,7 @@ namespace Repository
             var electiva1 = new Materia("Electiva 1", "", 16, 1);
             
             comunicacion.Previas.Add(new Previa(ISA1, TipoCreditoPrevia.Total));
+            comunicacion.Previas.Add(new Previa(tallerCom, TipoCreditoPrevia.Total));
             semestre9.AgregarMateria(comunicacion);
             semestre9.AgregarMateria(electiva1);
             
@@ -297,8 +310,22 @@ namespace Repository
             var electiva2 = new Materia("Electiva 2","", 16, 1);
             var electiva3 = new Materia("Electiva 3", "", 16, 1);
             
+            // Tesis (proyecto): requiere 30 créditos totales y estas previas
+            var tesis = new Materia("Tesis (Proyecto)", "", 30, 10);
+            tesis.Previas.Add(new Previa(bigdata, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(seguridad, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(tallerInnov, TipoCreditoPrevia.Total));
+            tesis.Previas.Add(new Previa(mach, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(arqui2, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(IA, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(teoria, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(fisica, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(ISA2, TipoCreditoPrevia.Parcial));
+            tesis.Previas.Add(new Previa(taller2, TipoCreditoPrevia.Total));
+
             semestre10.AgregarMateria(electiva2);
             semestre10.AgregarMateria(electiva3);
+            semestre10.AgregarMateria(tesis);
 
             return new List<Semestre>
             {
@@ -307,8 +334,10 @@ namespace Repository
                 semestre3,
                 semestre4,
                 semestre5,
+                semestre5y5,
                 semestre6,
                 semestre7,
+                semestre7y5,
                 semestre8,
                 semestre9,
                 semestre10
