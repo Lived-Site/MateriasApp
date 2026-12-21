@@ -108,6 +108,7 @@ namespace Repository
             var discreta = new Materia("Matematica Discreta", "", 0, 8);
             
             prog2.Previas.Add(new Previa(prog1, TipoCreditoPrevia.Parcial));
+            fisica.Previas.Add(new Previa(calculo1, TipoCreditoPrevia.Parcial));
             var semestre2 = new Semestre(2);
             semestre2.AgregarMateria(prog2);
             semestre2.AgregarMateria(discreta);
@@ -228,13 +229,13 @@ namespace Repository
             ISA2.Previas.Add(new Previa(da2, TipoCreditoPrevia.Parcial));
             ISA2.Previas.Add(new Previa(pr, TipoCreditoPrevia.Parcial));
             ISA2.Previas.Add(new Previa(ISA1, TipoCreditoPrevia.Parcial));
-            arqui2.Previas.Add(new Previa(A2, TipoCreditoPrevia.Total));
+            arqui2.Previas.Add(new Previa(A1, TipoCreditoPrevia.Total));
             arqui2.Previas.Add(new Previa(bd2, TipoCreditoPrevia.Total));
-            arqui2.Previas.Add(new Previa(da1, TipoCreditoPrevia.Parcial));
+            arqui2.Previas.Add(new Previa(da2, TipoCreditoPrevia.Parcial));
             arqui2.Previas.Add(new Previa(pr, TipoCreditoPrevia.Parcial));
             bigdata.Previas.Add(new Previa(bd2, TipoCreditoPrevia.Parcial));
             bigdata.Previas.Add(new Previa(da1, TipoCreditoPrevia.Total));
-            bigdata.Previas.Add(new Previa(SO, TipoCreditoPrevia.Parcial));
+            bigdata.Previas.Add(new Previa(SO, TipoCreditoPrevia.Total));
 
             semestre7.AgregarMateria(IA);
             semestre7.AgregarMateria(bigdata);
@@ -258,10 +259,10 @@ namespace Repository
             arqui3.Previas.Add(new Previa(ISA2, TipoCreditoPrevia.Parcial));
 
             ti.Previas.Add(new Previa(bd2, TipoCreditoPrevia.Total));
-            ti.Previas.Add(new Previa(da2, TipoCreditoPrevia.Total));
-            ti.Previas.Add(new Previa(pr, TipoCreditoPrevia.Total));
-            ti.Previas.Add(new Previa(teoria, TipoCreditoPrevia.Total));
-            ti.Previas.Add(new Previa(ISA1, TipoCreditoPrevia.Total));
+            ti.Previas.Add(new Previa(da2, TipoCreditoPrevia.Parcial));
+            ti.Previas.Add(new Previa(pr, TipoCreditoPrevia.Parcial));
+            ti.Previas.Add(new Previa(teoria, TipoCreditoPrevia.Parcial));
+            ti.Previas.Add(new Previa(ISA1, TipoCreditoPrevia.Parcial));
 
             lenguajes.Previas.Add(new Previa(A1, TipoCreditoPrevia.Parcial));
             lenguajes.Previas.Add(new Previa(logica, TipoCreditoPrevia.Parcial));
